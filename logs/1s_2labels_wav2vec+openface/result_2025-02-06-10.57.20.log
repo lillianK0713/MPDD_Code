@@ -1,0 +1,58 @@
+2025-02-06 10:57:21,540 - utils.logger2025-02-06-10.57.20 - INFO - splitwindow_time=1s, audiofeature_method=wav2vec, videofeature_method=openface
+2025-02-06 10:57:21,540 - utils.logger2025-02-06-10.57.20 - INFO - batch_size=16, num_epochs=500, labels=2, feature_max_len=25, lr=6e-05
+2025-02-06 10:57:21,550 - utils.logger2025-02-06-10.57.20 - INFO - Using random seed: 3407
+2025-02-06 10:57:21,550 - utils.logger2025-02-06-10.57.20 - INFO - 使用的个性化特征文件：D:/HACI/MMchallenge/NEUQdata\feature_personalized/descriptions_embeddings_with_ids.npy
+2025-02-06 10:57:21,556 - utils.logger2025-02-06-10.57.20 - INFO - The number of training samples = 237
+2025-02-06 10:57:21,557 - utils.logger2025-02-06-10.57.20 - INFO - The number of val samples = 27
+2025-02-06 10:57:23,565 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 1/500, Avg Loss: 0.6978935440, Weighted F1: 0.5555555556, Unweighted F1: 0.5500000000, Weighted Acc: 0.5500000004, Unweighted Acc: 0.5555555556
+2025-02-06 10:57:23,566 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[9 6]
+ [6 6]]
+2025-02-06 10:57:25,172 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 2/500, Avg Loss: 0.6982799331, Weighted F1: 0.4548036759, Unweighted F1: 0.4721804511, Weighted Acc: 0.5583333303, Unweighted Acc: 0.5185185185
+2025-02-06 10:57:25,172 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 3 12]
+ [ 1 11]]
+2025-02-06 10:57:26,550 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 3/500, Avg Loss: 0.6970443288, Weighted F1: 0.3968253968, Unweighted F1: 0.3571428571, Weighted Acc: 0.5000000042, Unweighted Acc: 0.5555555556
+2025-02-06 10:57:26,551 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[15  0]
+ [12  0]]
+2025-02-06 10:57:27,942 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 4/500, Avg Loss: 0.6945666273, Weighted F1: 0.3501461988, Unweighted F1: 0.3782894737, Weighted Acc: 0.5333333294, Unweighted Acc: 0.4814814815
+2025-02-06 10:57:27,943 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 1 14]
+ [ 0 12]]
+2025-02-06 10:57:30,571 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 5/500, Avg Loss: 0.6953227202, Weighted F1: 0.3968253968, Unweighted F1: 0.3571428571, Weighted Acc: 0.5000000042, Unweighted Acc: 0.5555555556
+2025-02-06 10:57:30,571 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[15  0]
+ [12  0]]
+2025-02-06 10:57:31,946 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 6/500, Avg Loss: 0.6956737359, Weighted F1: 0.2487373737, Unweighted F1: 0.2329545455, Weighted Acc: 0.2416666680, Unweighted Acc: 0.2592592593
+2025-02-06 10:57:31,947 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 6  9]
+ [11  1]]
+2025-02-06 10:57:33,298 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 7/500, Avg Loss: 0.7032878160, Weighted F1: 0.3709273183, Unweighted F1: 0.3909774436, Weighted Acc: 0.4833333304, Unweighted Acc: 0.4444444444
+2025-02-06 10:57:33,299 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 2 13]
+ [ 2 10]]
+2025-02-06 10:57:34,684 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 8/500, Avg Loss: 0.7040990194, Weighted F1: 0.3968253968, Unweighted F1: 0.3571428571, Weighted Acc: 0.5000000042, Unweighted Acc: 0.5555555556
+2025-02-06 10:57:34,684 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[15  0]
+ [12  0]]
+2025-02-06 10:57:36,079 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 9/500, Avg Loss: 0.6844578226, Weighted F1: 0.2735042735, Unweighted F1: 0.3076923077, Weighted Acc: 0.4999999958, Unweighted Acc: 0.4444444444
+2025-02-06 10:57:36,080 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 0 15]
+ [ 0 12]]
+2025-02-06 10:57:37,425 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 10/500, Avg Loss: 0.6938975692, Weighted F1: 0.3418803419, Unweighted F1: 0.3076923077, Weighted Acc: 0.4000000033, Unweighted Acc: 0.4444444444
+2025-02-06 10:57:37,426 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[12  3]
+ [12  0]]
+2025-02-06 10:57:38,716 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 11/500, Avg Loss: 0.6908533096, Weighted F1: 0.3238636364, Unweighted F1: 0.3096590909, Weighted Acc: 0.3166666679, Unweighted Acc: 0.3333333333
+2025-02-06 10:57:38,717 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 7  8]
+ [10  2]]
+2025-02-06 10:57:40,068 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 12/500, Avg Loss: 0.6877782464, Weighted F1: 0.4296296296, Unweighted F1: 0.4000000000, Weighted Acc: 0.4750000033, Unweighted Acc: 0.5185185185
+2025-02-06 10:57:40,069 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[13  2]
+ [11  1]]
+2025-02-06 10:57:41,437 - utils.logger2025-02-06-10.57.20 - INFO - Epoch 13/500, Avg Loss: 0.6935961564, Weighted F1: 0.3709273183, Unweighted F1: 0.3909774436, Weighted Acc: 0.4833333304, Unweighted Acc: 0.4444444444
+2025-02-06 10:57:41,438 - utils.logger2025-02-06-10.57.20 - INFO - Confusion Matrix:
+[[ 2 13]
+ [ 2 10]]
